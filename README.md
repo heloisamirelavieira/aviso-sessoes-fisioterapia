@@ -1,4 +1,4 @@
-# Aviso automático de sessões de fisioterapia (Automação com IA)
+# Aviso automático de sessões de fisioterapia (Automação de avisos com Google Apps Script e Telegram, desenvolvida com apoio de IA)
 
 Automação que avisa o paciente pelo Telegram, com antecedência, quando as sessões do pedido de fisioterapia estão acabando.
 
